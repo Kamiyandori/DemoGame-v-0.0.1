@@ -17,12 +17,6 @@ RPG de captura y combate por turnos hecho en Godot 4, con un mundo de estilo HD-
 - Autoguardado y 3 ranuras de partida
 - Teclado, ratón y mando de Xbox
 
-## Cómo ejecutarlo
-
-1. Instala [Godot 4](https://godotengine.org).
-2. Descarga o clona este repositorio.
-3. En Godot, pulsa **Importar** y elige `project.godot`.
-4. Pulsa **F5**.
 
 ## Controles
 
