@@ -1,0 +1,8 @@
+config_version=5
+
+[application]
+config/name="Criaturas"
+run/main_scene="res://main.tscn"
+
+[display]
+window/stretch/mode="canvas_items"
